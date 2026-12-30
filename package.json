@@ -12,5 +12,5 @@
     "check": "node scripts/check.js",
     "demo": "node scripts/demo.js"
   },
-  "dependencies": { "discord.js": "^14.22.1", "zod": "^4.1.5" }
+  "dependencies": { "discord.js": "^14.29.0", "zod": "^4.1.5" }
 }
